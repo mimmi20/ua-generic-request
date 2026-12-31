@@ -18,8 +18,8 @@ use UaArchitecture\Architecture;
 use UaBits\Bits;
 use UaData\EngineInterface;
 use UaData\OsInterface;
+use UaFormFactor\FormFactor;
 use UaRequest\Exception\NotFoundException;
-use UaResult\Device\FormFactor;
 
 interface HeaderInterface
 {

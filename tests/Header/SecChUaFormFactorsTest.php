@@ -21,9 +21,9 @@ use UaArchitecture\Architecture;
 use UaBits\Bits;
 use UaData\Engine;
 use UaData\Os;
+use UaFormFactor\FormFactor;
 use UaRequest\Exception\NotFoundException;
 use UaRequest\Header\SecChUaFormFactors;
-use UaResult\Device\FormFactor;
 
 use function sprintf;
 
