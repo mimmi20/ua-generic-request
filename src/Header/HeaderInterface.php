@@ -15,10 +15,10 @@ namespace UaRequest\Header;
 
 use BrowserDetector\Version\VersionInterface;
 use UaArchitecture\Architecture;
+use UaBits\Bits;
 use UaData\EngineInterface;
 use UaData\OsInterface;
 use UaRequest\Exception\NotFoundException;
-use UaResult\Bits\Bits;
 use UaResult\Device\FormFactor;
 
 interface HeaderInterface
