@@ -40,7 +40,7 @@ final class PlatformVersionOnlyHeaderTest extends TestCase
             ->expects(self::once())
             ->method('hasPlatformVersion')
             ->with($ua)
-            ->willReturn(value: true);
+            ->willReturn(true);
         $platformVersion
             ->expects(self::once())
             ->method('getPlatformVersionWithOs')

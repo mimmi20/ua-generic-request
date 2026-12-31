@@ -89,7 +89,7 @@ final class PlatformHeaderTest extends TestCase
             ->expects(self::exactly(2))
             ->method('hasPlatformCode')
             ->with($ua)
-            ->willReturn(value: true);
+            ->willReturn(true);
         $platformCode
             ->expects(self::once())
             ->method('getPlatformCode')
@@ -101,7 +101,7 @@ final class PlatformHeaderTest extends TestCase
             ->expects(self::once())
             ->method('hasPlatformVersion')
             ->with($ua)
-            ->willReturn(value: true);
+            ->willReturn(true);
         $platformVersion
             ->expects(self::once())
             ->method('getPlatformVersionWithOs')
@@ -191,7 +191,7 @@ final class PlatformHeaderTest extends TestCase
             ->expects(self::exactly(2))
             ->method('hasPlatformCode')
             ->with($ua)
-            ->willReturn(value: false);
+            ->willReturn(false);
         $platformCode
             ->expects(self::once())
             ->method('getPlatformCode')
@@ -291,7 +291,7 @@ final class PlatformHeaderTest extends TestCase
             ->expects(self::exactly(2))
             ->method('hasPlatformCode')
             ->with($ua)
-            ->willReturn(value: true);
+            ->willReturn(true);
         $platformCode
             ->expects(self::once())
             ->method('getPlatformCode')
@@ -303,7 +303,7 @@ final class PlatformHeaderTest extends TestCase
             ->expects(self::once())
             ->method('hasPlatformVersion')
             ->with($ua)
-            ->willReturn(value: false);
+            ->willReturn(false);
         $platformVersion
             ->expects(self::once())
             ->method('getPlatformVersionWithOs')

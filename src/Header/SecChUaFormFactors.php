@@ -15,7 +15,7 @@ namespace UaRequest\Header;
 
 use Override;
 use TypeError;
-use UaResult\Device\FormFactor;
+use UaFormFactor\FormFactor;
 use ValueError;
 
 use function preg_match_all;

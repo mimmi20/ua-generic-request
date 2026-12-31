@@ -52,13 +52,13 @@ final class GenericRequestTest extends TestCase
             ->willReturn($deviceUa);
         $header1->expects(self::never())
             ->method('hasPlatformCode')
-            ->willReturn(value: false);
+            ->willReturn(false);
         $header1->expects(self::never())
             ->method('hasClientCode')
-            ->willReturn(value: false);
+            ->willReturn(false);
         $header1->expects(self::never())
             ->method('hasDeviceCode')
-            ->willReturn(value: true);
+            ->willReturn(true);
 
         $header2 = $this->createMock(HeaderInterface::class);
         $header2->expects(self::never())
@@ -66,16 +66,16 @@ final class GenericRequestTest extends TestCase
             ->willReturn($browserUa);
         $header2->expects(self::never())
             ->method('hasPlatformCode')
-            ->willReturn(value: false);
+            ->willReturn(false);
         $header2->expects(self::never())
             ->method('hasClientCode')
-            ->willReturn(value: true);
+            ->willReturn(true);
         $header2->expects(self::never())
             ->method('hasEngineCode')
-            ->willReturn(value: true);
+            ->willReturn(true);
         $header2->expects(self::never())
             ->method('hasDeviceCode')
-            ->willReturn(value: false);
+            ->willReturn(false);
 
         $header3 = $this->createMock(HeaderInterface::class);
         $header3->expects(self::never())
@@ -83,16 +83,16 @@ final class GenericRequestTest extends TestCase
             ->willReturn($userAgent);
         $header3->expects(self::never())
             ->method('hasPlatformCode')
-            ->willReturn(value: true);
+            ->willReturn(true);
         $header3->expects(self::never())
             ->method('hasClientCode')
-            ->willReturn(value: true);
+            ->willReturn(true);
         $header3->expects(self::never())
             ->method('hasEngineCode')
-            ->willReturn(value: true);
+            ->willReturn(true);
         $header3->expects(self::never())
             ->method('hasDeviceCode')
-            ->willReturn(value: true);
+            ->willReturn(true);
 
         $loader = $this->createMock(HeaderLoaderInterface::class);
         $loader->expects(self::never())

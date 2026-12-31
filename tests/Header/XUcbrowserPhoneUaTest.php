@@ -37,7 +37,7 @@ final class XUcbrowserPhoneUaTest extends TestCase
             ->expects(self::once())
             ->method('hasDeviceCode')
             ->with($ua)
-            ->willReturn(value: true);
+            ->willReturn(true);
         $deviceCode
             ->expects(self::once())
             ->method('getDeviceCode')
@@ -49,7 +49,7 @@ final class XUcbrowserPhoneUaTest extends TestCase
             ->expects(self::once())
             ->method('hasClientCode')
             ->with($ua)
-            ->willReturn(value: true);
+            ->willReturn(true);
         $clientCode
             ->expects(self::once())
             ->method('getClientCode')

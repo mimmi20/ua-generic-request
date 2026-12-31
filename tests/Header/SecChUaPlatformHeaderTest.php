@@ -83,7 +83,7 @@ final class SecChUaPlatformHeaderTest extends TestCase
             ->expects(self::once())
             ->method('hasPlatformCode')
             ->with($ua)
-            ->willReturn(value: true);
+            ->willReturn(true);
         $platformCode
             ->expects(self::once())
             ->method('getPlatformCode')
@@ -95,12 +95,12 @@ final class SecChUaPlatformHeaderTest extends TestCase
             ->expects(self::once())
             ->method('hasDeviceCode')
             ->with($ua)
-            ->willReturn(value: false);
+            ->willReturn(false);
         $deviceCode
             ->expects(self::once())
             ->method('getDeviceCode')
             ->with($ua)
-            ->willReturn(value: null);
+            ->willReturn(null);
 
         $secChUaPlatformHeader = new SecChUaPlatformHeader($ua, $platformCode, $deviceCode);
 

@@ -92,7 +92,7 @@ final class XRequestedWithTest extends TestCase
             ->expects(self::once())
             ->method('hasClientCode')
             ->with($ua)
-            ->willReturn(value: true);
+            ->willReturn(true);
         $clientCode
             ->expects(self::once())
             ->method('getClientCode')
@@ -104,7 +104,7 @@ final class XRequestedWithTest extends TestCase
             ->expects(self::once())
             ->method('hasClientVersion')
             ->with($ua)
-            ->willReturn(value: true);
+            ->willReturn(true);
         $clientVersion
             ->expects(self::once())
             ->method('getClientVersion')
@@ -116,7 +116,7 @@ final class XRequestedWithTest extends TestCase
             ->expects(self::once())
             ->method('hasPlatformCode')
             ->with($ua)
-            ->willReturn(value: true);
+            ->willReturn(true);
         $platformCode
             ->expects(self::once())
             ->method('getPlatformCode')

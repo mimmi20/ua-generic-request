@@ -17,13 +17,13 @@ use BrowserDetector\Version\NullVersion;
 use PHPUnit\Framework\Attributes\DataProvider;
 use PHPUnit\Framework\Exception;
 use PHPUnit\Framework\TestCase;
+use UaArchitecture\Architecture;
+use UaBits\Bits;
 use UaData\Engine;
 use UaData\Os;
+use UaFormFactor\FormFactor;
 use UaRequest\Exception\NotFoundException;
 use UaRequest\Header\SecChUaFormFactors;
-use UaResult\Bits\Bits;
-use UaResult\Device\Architecture;
-use UaResult\Device\FormFactor;
 
 use function sprintf;
 
@@ -176,7 +176,7 @@ final class SecChUaFormFactorsTest extends TestCase
             ['"Desktop"', true, [FormFactor::desktop]],
             ['"Tablet"', true, [FormFactor::tablet]],
             ['"Automotive"', true, [FormFactor::automotive]],
-            ['"Xr"', true, [FormFactor::xr]],
+            ['"XR"', true, [FormFactor::xr]],
             ['""', false, []],
             ['"EInk", "Watch"', true, [FormFactor::eink, FormFactor::watch]],
             ['"abc"', false, [FormFactor::unknown]],

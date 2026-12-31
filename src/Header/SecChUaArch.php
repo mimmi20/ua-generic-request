@@ -15,7 +15,7 @@ namespace UaRequest\Header;
 
 use Override;
 use TypeError;
-use UaResult\Device\Architecture;
+use UaArchitecture\Architecture;
 use ValueError;
 
 use function mb_trim;

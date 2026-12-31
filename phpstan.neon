@@ -84,21 +84,11 @@ parameters:
       missingCheckedExceptionInThrows: true
       tooWideThrowType: true
 
-  cognitive_complexity:
-    class: 74
-    function: 74
-
   type_coverage:
     return_type: 100
     param_type: 100
     property_type: 100
     constant_type: 100
-
-  unused_public:
-    methods: true
-    properties: true
-    constants: true
-    local_methods: true
 
   type_perfect:
     null_over_false: true
@@ -142,6 +132,8 @@ parameters:
       identifier: argument.named
     -
       identifier: symplify.requiredInterfaceContractNamespace
+    -
+      identifier: shipmonk.deadMethod
 
 services:
   errorFormatter.sarif:

@@ -132,7 +132,7 @@ final class XOperaminiPhoneUaTest extends TestCase
             ->expects(self::once())
             ->method('hasDeviceCode')
             ->with($ua)
-            ->willReturn(value: true);
+            ->willReturn(true);
         $deviceCode
             ->expects(self::once())
             ->method('getDeviceCode')
@@ -144,7 +144,7 @@ final class XOperaminiPhoneUaTest extends TestCase
             ->expects(self::once())
             ->method('hasClientCode')
             ->with($ua)
-            ->willReturn(value: true);
+            ->willReturn(true);
         $clientCode
             ->expects(self::once())
             ->method('getClientCode')
@@ -156,7 +156,7 @@ final class XOperaminiPhoneUaTest extends TestCase
             ->expects(self::once())
             ->method('hasClientVersion')
             ->with($ua)
-            ->willReturn(value: true);
+            ->willReturn(true);
         $clientVersion
             ->expects(self::once())
             ->method('getClientVersion')
@@ -168,7 +168,7 @@ final class XOperaminiPhoneUaTest extends TestCase
             ->expects(self::once())
             ->method('hasPlatformCode')
             ->with($ua)
-            ->willReturn(value: true);
+            ->willReturn(true);
         $platformCode
             ->expects(self::once())
             ->method('getPlatformCode')
@@ -180,7 +180,7 @@ final class XOperaminiPhoneUaTest extends TestCase
             ->expects(self::once())
             ->method('hasEngineCode')
             ->with($ua)
-            ->willReturn(value: true);
+            ->willReturn(true);
         $engineCode
             ->expects(self::once())
             ->method('getEngineCode')

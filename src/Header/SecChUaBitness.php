@@ -15,7 +15,7 @@ namespace UaRequest\Header;
 
 use Override;
 use TypeError;
-use UaResult\Bits\Bits;
+use UaBits\Bits;
 use ValueError;
 
 use function is_numeric;
