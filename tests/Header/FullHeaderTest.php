@@ -135,7 +135,7 @@ final class FullHeaderTest extends TestCase
             ->expects(self::once())
             ->method('hasDeviceCode')
             ->with($ua)
-            ->willReturn(value: true);
+            ->willReturn(true);
         $deviceCode
             ->expects(self::once())
             ->method('getDeviceCode')
@@ -147,7 +147,7 @@ final class FullHeaderTest extends TestCase
             ->expects(self::once())
             ->method('hasClientCode')
             ->with($ua)
-            ->willReturn(value: true);
+            ->willReturn(true);
         $clientCode
             ->expects(self::once())
             ->method('getClientCode')
@@ -159,7 +159,7 @@ final class FullHeaderTest extends TestCase
             ->expects(self::once())
             ->method('hasClientVersion')
             ->with($ua)
-            ->willReturn(value: true);
+            ->willReturn(true);
         $clientVersion
             ->expects(self::once())
             ->method('getClientVersion')
@@ -171,7 +171,7 @@ final class FullHeaderTest extends TestCase
             ->expects(self::once())
             ->method('hasPlatformCode')
             ->with($ua)
-            ->willReturn(value: true);
+            ->willReturn(true);
         $platformCode
             ->expects(self::once())
             ->method('getPlatformCode')
@@ -183,7 +183,7 @@ final class FullHeaderTest extends TestCase
             ->expects(self::once())
             ->method('hasPlatformVersion')
             ->with($ua)
-            ->willReturn(value: true);
+            ->willReturn(true);
         $platformVersion
             ->expects(self::once())
             ->method('getPlatformVersionWithOs')
@@ -195,7 +195,7 @@ final class FullHeaderTest extends TestCase
             ->expects(self::once())
             ->method('hasEngineCode')
             ->with($ua)
-            ->willReturn(value: true);
+            ->willReturn(true);
         $engineCode
             ->expects(self::once())
             ->method('getEngineCode')
@@ -207,7 +207,7 @@ final class FullHeaderTest extends TestCase
             ->expects(self::once())
             ->method('hasEngineVersion')
             ->with($ua)
-            ->willReturn(value: true);
+            ->willReturn(true);
         $engineVersion
             ->expects(self::once())
             ->method('getEngineVersionWithEngine')

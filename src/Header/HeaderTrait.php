@@ -16,11 +16,11 @@ namespace UaRequest\Header;
 use BrowserDetector\Version\NullVersion;
 use BrowserDetector\Version\VersionInterface;
 use Override;
+use UaArchitecture\Architecture;
 use UaData\EngineInterface;
 use UaData\OsInterface;
 use UaRequest\Exception\NotFoundException;
 use UaResult\Bits\Bits;
-use UaResult\Device\Architecture;
 use UaResult\Device\FormFactor;
 
 // @phpcs:disable SlevomatCodingStandard.Classes.RequireConstructorPropertyPromotion.RequiredConstructorPropertyPromotion

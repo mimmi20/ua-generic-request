@@ -83,7 +83,7 @@ final class ClientHeaderTest extends TestCase
             ->expects(self::exactly(2))
             ->method('hasClientCode')
             ->with($ua)
-            ->willReturn(value: true);
+            ->willReturn(true);
         $clientCode
             ->expects(self::once())
             ->method('getClientCode')
@@ -95,7 +95,7 @@ final class ClientHeaderTest extends TestCase
             ->expects(self::once())
             ->method('hasClientVersion')
             ->with($ua)
-            ->willReturn(value: true);
+            ->willReturn(true);
         $clientVersion
             ->expects(self::once())
             ->method('getClientVersion')
@@ -107,7 +107,7 @@ final class ClientHeaderTest extends TestCase
             ->expects(self::exactly(2))
             ->method('hasEngineCode')
             ->with($ua)
-            ->willReturn(value: true);
+            ->willReturn(true);
         $engineCode
             ->expects(self::once())
             ->method('getEngineCode')
@@ -119,7 +119,7 @@ final class ClientHeaderTest extends TestCase
             ->expects(self::once())
             ->method('hasEngineVersion')
             ->with($ua)
-            ->willReturn(value: true);
+            ->willReturn(true);
         $engineVersion
             ->expects(self::once())
             ->method('getEngineVersionWithEngine')
@@ -226,7 +226,7 @@ final class ClientHeaderTest extends TestCase
             ->expects(self::exactly(2))
             ->method('hasClientCode')
             ->with($ua)
-            ->willReturn(value: false);
+            ->willReturn(false);
         $clientCode
             ->expects(self::once())
             ->method('getClientCode')
@@ -248,7 +248,7 @@ final class ClientHeaderTest extends TestCase
             ->expects(self::exactly(2))
             ->method('hasEngineCode')
             ->with($ua)
-            ->willReturn(value: true);
+            ->willReturn(true);
         $engineCode
             ->expects(self::once())
             ->method('getEngineCode')
@@ -260,7 +260,7 @@ final class ClientHeaderTest extends TestCase
             ->expects(self::once())
             ->method('hasEngineVersion')
             ->with($ua)
-            ->willReturn(value: true);
+            ->willReturn(true);
         $engineVersion
             ->expects(self::once())
             ->method('getEngineVersionWithEngine')
@@ -367,7 +367,7 @@ final class ClientHeaderTest extends TestCase
             ->expects(self::exactly(2))
             ->method('hasClientCode')
             ->with($ua)
-            ->willReturn(value: true);
+            ->willReturn(true);
         $clientCode
             ->expects(self::once())
             ->method('getClientCode')
@@ -379,7 +379,7 @@ final class ClientHeaderTest extends TestCase
             ->expects(self::once())
             ->method('hasClientVersion')
             ->with($ua)
-            ->willReturn(value: false);
+            ->willReturn(false);
         $clientVersion
             ->expects(self::once())
             ->method('getClientVersion')
@@ -391,7 +391,7 @@ final class ClientHeaderTest extends TestCase
             ->expects(self::exactly(2))
             ->method('hasEngineCode')
             ->with($ua)
-            ->willReturn(value: true);
+            ->willReturn(true);
         $engineCode
             ->expects(self::once())
             ->method('getEngineCode')
@@ -403,7 +403,7 @@ final class ClientHeaderTest extends TestCase
             ->expects(self::once())
             ->method('hasEngineVersion')
             ->with($ua)
-            ->willReturn(value: true);
+            ->willReturn(true);
         $engineVersion
             ->expects(self::once())
             ->method('getEngineVersionWithEngine')

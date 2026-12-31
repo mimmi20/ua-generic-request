@@ -14,11 +14,11 @@ declare(strict_types = 1);
 namespace UaRequest\Header;
 
 use BrowserDetector\Version\VersionInterface;
+use UaArchitecture\Architecture;
 use UaData\EngineInterface;
 use UaData\OsInterface;
 use UaRequest\Exception\NotFoundException;
 use UaResult\Bits\Bits;
-use UaResult\Device\Architecture;
 use UaResult\Device\FormFactor;
 
 interface HeaderInterface

@@ -19,12 +19,12 @@ use BrowserDetector\Version\VersionBuilder;
 use PHPUnit\Framework\Attributes\DataProvider;
 use PHPUnit\Framework\Exception;
 use PHPUnit\Framework\TestCase;
+use UaArchitecture\Architecture;
 use UaData\Engine;
 use UaData\Os;
 use UaRequest\Exception\NotFoundException;
 use UaRequest\Header\SecChUaFullVersion;
 use UaResult\Bits\Bits;
-use UaResult\Device\Architecture;
 use UaResult\Device\FormFactor;
 use UnexpectedValueException;
 

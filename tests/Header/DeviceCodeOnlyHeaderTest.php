@@ -32,7 +32,7 @@ final class DeviceCodeOnlyHeaderTest extends TestCase
             ->expects(self::once())
             ->method('hasDeviceCode')
             ->with($ua)
-            ->willReturn(value: true);
+            ->willReturn(true);
         $deviceCode
             ->expects(self::once())
             ->method('getDeviceCode')
