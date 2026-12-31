@@ -176,7 +176,7 @@ final class SecChUaFormFactorsTest extends TestCase
             ['"Desktop"', true, [FormFactor::desktop]],
             ['"Tablet"', true, [FormFactor::tablet]],
             ['"Automotive"', true, [FormFactor::automotive]],
-            ['"Xr"', true, [FormFactor::xr]],
+            ['"XR"', true, [FormFactor::xr]],
             ['""', false, []],
             ['"EInk", "Watch"', true, [FormFactor::eink, FormFactor::watch]],
             ['"abc"', false, [FormFactor::unknown]],
