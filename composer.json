@@ -24,7 +24,7 @@
     "mimmi20/ua-architecture": "^1.0.0",
     "mimmi20/ua-bits": "^1.0.0",
     "mimmi20/ua-data-interface": "^3.0.1",
-    "mimmi20/ua-form-factor": "^1.0.0",
+    "mimmi20/ua-form-factor": "^1.0.1",
     "mimmi20/ua-parser-interface": "^7.0.5",
     "psr/http-message": "^1.1 || ^2.0"
   },
