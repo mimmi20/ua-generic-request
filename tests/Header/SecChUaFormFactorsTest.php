@@ -180,6 +180,7 @@ final class SecChUaFormFactorsTest extends TestCase
             ['""', false, []],
             ['"EInk", "Watch"', true, [FormFactor::eink, FormFactor::watch]],
             ['"abc"', false, [FormFactor::unknown]],
+            ['"EInk", "Xr"', true, [FormFactor::eink, FormFactor::xr]],
         ];
     }
 }
